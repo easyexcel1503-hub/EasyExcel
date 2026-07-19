@@ -5,15 +5,15 @@
 
 const SITE_CONFIG = {
     // BRANDING
-    brandName: "Your Consulting Name",  // ← CHANGE THIS
-    consultantName: "Your Name",         // ← CHANGE THIS
-    tagline: "Business Solutions & Systems",  // ← CHANGE THIS
+    brandName: "EasyExcel",  // ← CHANGE THIS
+    consultantName: "Anupam",         // ← CHANGE THIS
+    tagline: "Learn . Grow . Excel . Succeed",  // ← CHANGE THIS
     
     // CONTACT INFORMATION
     contact: {
-        email: "your.email@example.com",  // ← CHANGE THIS
-        phone: "+1 (555) 123-4567",       // ← CHANGE THIS
-        whatsapp: "+1 (555) 123-4567",    // ← CHANGE THIS (optional)
+        email: "easyexcel1503@gmaicom",  // ← CHANGE THIS
+        phone: "",       // ← CHANGE THIS
+        whatsapp: "",    // ← CHANGE THIS (optional)
     },
     
     // SOCIAL MEDIA LINKS (leave blank to hide)
