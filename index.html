@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Consulting Platform</title>
+    <meta name="description" content="Professional consulting services for business systems, process improvement, and data solutions">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/logo.svg" alt="Logo" class="logo-img">
+                <span id="brandName">Consulting Platform</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#problems" class="nav-link">Problems</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                <li><a href="#cases" class="nav-link">Cases</a></li>
+                <li><a href="#methods" class="nav-link">Methods</a></li>
+                <li><a href="#contact" class="nav-link btn-primary">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="navToggle">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Business Operations</h1>
+            <p>I help businesses identify problems, improve processes, organize data, and build systems that make work efficient and scalable.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Me</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('solutions').scrollIntoView({behavior:'smooth'})">See My Work</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="problems" class="problems">
+        <div class="container">
+            <h2>Problems I Solve</h2>
+            <div class="problems-grid" id="problemsGrid"></div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="services-grid" id="servicesGrid"></div>
+        </div>
+    </section>
+
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeServiceModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <h2>Solutions & Systems</h2>
+            <div class="filter-buttons" id="systemFilters"></div>
+            <div class="systems-grid" id="systemsGrid"></div>
+        </div>
+    </section>
+
+    <section id="cases" class="cases">
+        <div class="container">
+            <h2>Case Studies</h2>
+            <div class="filter-buttons" id="caseFilters"></div>
+            <div class="cases-grid" id="casesGrid"></div>
+        </div>
+    </section>
+
+    <section id="methods" class="methods">
+        <div class="container">
+            <h2>Methods & Frameworks</h2>
+            <div class="methods-grid" id="methodsGrid"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company</label>
+                        <input type="text" id="company" name="company">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Contact Details</h4>
+                        <p>Email: <span id="contactEmail">contact@example.com</span></p>
+                        <p>Phone: <span id="contactPhone">+1 (555) 123-4567</span></p>
+                    </div>
+                    <div class="social" id="socialLinks"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Consulting Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="data/site-config.js"></script>
+    <script src="data/services.js"></script>
+    <script src="data/systems.js"></script>
+    <script src="data/case-studies.js"></script>
+    <script src="data/methods.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
